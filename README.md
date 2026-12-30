@@ -4,6 +4,16 @@
 
 Encontro onde a operação perde tempo e receita, redesenho o processo, coloco no CRM e meço se melhorou.
 
+## Resultados que já entreguei
+
+| O que fiz | Resultado |
+|---|---|
+| Configurei o pipeline de operações de uma área no HubSpot | Fechamento de cerca de **3 dias para 1 dia útil** |
+| Criei um playbook operacional com trilha de certificação | Usado por **cerca de 30 pessoas** |
+| Criei um indicador próprio de saúde de uso do CRM | Aplicado a **6 times**, entre comercial e operações |
+
+São resultados reais, sem identificar a empresa.
+
 ## Comece por aqui
 
 | Se você quer ver | Projeto | A ideia em uma linha |
@@ -21,7 +31,7 @@ Encontro onde a operação perde tempo e receita, redesenho o processo, coloco n
 - [Roadmap de implantação](https://github.com/camillafonsecaops-alt/case-roadmap-crm-hubspot): dois cenários, caminho crítico e teste de estresse
 
 **Receita**
-- [Radar do funil](https://github.com/camillafonsecaops-alt/case-growth-revops-funil): quanto é confiável e onde agir na semana
+- [Radar do funil](https://github.com/camillafonsecaops-alt/case-growth-revops-funil): o que conferir e onde agir na semana
 - [Origem de leads e receita por canal](https://github.com/camillafonsecaops-alt/atribuicao-origem-leads): quatro modelos, quatro respostas
 - [Auditoria de qualificação com IA](https://github.com/camillafonsecaops-alt/auditoria-qualificacao-comercial): prova por campo e concordância com pessoas
 
@@ -35,7 +45,7 @@ Encontro onde a operação perde tempo e receita, redesenho o processo, coloco n
 1. **Lacuna vira pergunta, não conclusão.** Se a base não explica o motivo, pergunto antes de agir.
 2. **Nativo primeiro, código quando precisa.** A melhor automação é a que outra pessoa consegue manter.
 3. **IA sugere, regra confere, pessoa responde.** Nada chega ao cliente ou ao CRM sem essa ordem.
-4. **Sem ponto de partida, não há resultado.** Meço antes de mudar.
+4. **Sem ponto de partida, não há como provar resultado.** Meço antes de mudar.
 
 ## Ferramentas
 
@@ -50,6 +60,6 @@ HubSpot Revenue Operations e Sales Hub Software, Lean Six Sigma Green Belt e Yel
 
 ## Sobre estes repositórios
 
-Todos usam dados fictícios e não trazem informação de empregadores ou clientes. As regras, o método e as decisões são meus. O código foi escrito com apoio de IA. Cada projeto diz o que foi testado e o que ainda não foi.
+Os projetos usam dados fictícios. Os três resultados acima são reais e aparecem sem identificar empresa ou cliente. As regras, o método e as decisões são meus. O código foi escrito com apoio de IA. Cada projeto diz o que foi testado e o que ainda não foi.
 
 **Contato:** [LinkedIn](https://www.linkedin.com/in/fonsecacamilla) e camillafonseca.ops@gmail.com
