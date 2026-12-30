@@ -24,6 +24,7 @@ Ouvir quem executa, mapear AS IS, desenhar TO BE, implantar, sustentar e medir.
 | [IA para tabelas de preço](https://github.com/camillafonsecaops-alt/case-ia-precos-fornecedores) | n8n, IA e aprovação humana |
 | [Roadmap de CRM](https://github.com/camillafonsecaops-alt/case-roadmap-crm-hubspot) | Planejamento e governança (proposta) |
 | [Funil e RevOps](https://github.com/camillafonsecaops-alt/case-growth-revops-funil) | Análise e priorização (proposta) |
+| [Diagnóstico comercial](https://github.com/camillafonsecaops-alt/case-diagnostico-comercial) | Análise de funil, storytelling com dados e outbound |
 
 ## Competências
 
