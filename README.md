@@ -10,7 +10,7 @@ Encontro onde a operação perde tempo e receita, redesenho o processo, coloco n
 |---|---|
 | Configurei o pipeline de operações de uma área no HubSpot | Fechamento de cerca de **3 dias para 1 dia útil** |
 | Criei um playbook operacional com trilha de certificação | Usado por **cerca de 30 pessoas** |
-| Criei um indicador próprio de saúde de uso do CRM | Aplicado a **6 times**, entre comercial e operações |
+| Criei um indicador próprio de saúde de uso do CRM | Aplicado a **6 equipes**, entre comercial e operações |
 
 São resultados reais, sem identificar a empresa.
 
